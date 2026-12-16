@@ -24,7 +24,7 @@ Before you begin, ensure you have the following installed:
    spring.datasource.username=your_username
    spring.datasource.password=your_password
    ```
-   (The default file uses username='root' and password='Tharun@2025')
+   (The default file reads the password from the `DB_PASSWORD` environment variable.)
 
 ### 2. Backend Setup
 
